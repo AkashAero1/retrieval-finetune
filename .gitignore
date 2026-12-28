@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: your API key lives here, never on GitHub
+settings.local.toml
+
+# Raw downloads and trained model weights (large, rebuildable)
+data/raw/
+runs/*/model/
+runs/*/checkpoints/
+*.safetensors
+*.bin
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Personal study notes, local only
+LEARNING_NOTES.md
+
+# Run logs
+runs/*.log

@@ -1,0 +1,12 @@
+# Copy this file to settings.local.toml and fill it in.
+# settings.local.toml is in .gitignore, so your key never reaches GitHub.
+
+[gemini]
+api_key = ""                     # https://aistudio.google.com/apikey
+model = "gemini-3.5-flash"       # answers and judges in the end-to-end check
+querygen_model = "gemini-3.5-flash-lite"  # writes the queries (free tier of 3.5-flash: 20 requests/day)
+requests_per_minute = 10         # stay under your free-tier limit
+thinking_level = "minimal"       # Gemini 3 thinking: minimal | low | medium | high
+
+[agent_nexus]
+path = "D:/PROJECTS/agent_nexus" # only needed for the chunking check and the end-to-end eval

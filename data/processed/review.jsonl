@@ -1,0 +1,150 @@
+{"query_id": "people-group/time-off-and-absence/leave-types#019::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#001::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/readmes/rey-manlangit#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/marketing-collaboration#006::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/security-and-technology-policies/security-and-technology-policies-management#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/vpn/troubleshooting#000::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/1password/setup#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/process-for-a-conference-sweepstakes#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/sentinelone/setup#007::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/offboarding/offboarding_standards#020::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-retaliation-policy#003::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/security-logging-standard#007::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#000::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/policies/website-terms-of-use#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#000::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#007::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/gitlab-related-party-transactions-policy#025::q", "kind": "question", "verdict": "n", "reviewer": "llm", "note": "misreads the passage: the chunk lists director pay as an exception, it doesn't say which pay must be reported"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#046::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/jihu-support/jihu-database-change-process#016::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/process-for-a-conference-sweepstakes#030::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/workspace#030::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/career-development/igp-guide#020::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/sentinelone/setup#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#006::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/offboarding/offboarding_standards#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/linux/setup#007::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/acceptable-use-policy#022::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-corruption-policy#048::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#030::k", "kind": "keywords", "verdict": "n", "reviewer": "llm", "note": "no country named; 5 benefit pages have different statutory vacation rules"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm", "note": "duplicate_elsewhere: same text on the Android, iOS, macOS and Windows posture pages"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#015::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/marketing-collaboration#014::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/the-gitlab-test-remote-work#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/enterprise-applications/pmo#024::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/leadership-dib-council#007::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-policies#017::q", "kind": "question", "verdict": "p", "reviewer": "llm", "note": "says what Talent Acquisition does, not whom the candidate contacts"}
+{"query_id": "business-technology/enterprise-applications/entapps-crm#009::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/password-standard#008::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/career-development/igp-guide#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/esg/fy23-esg-report#031::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/acceptable-use-policy#028::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/workspace#058::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/ai-functionality-terms-v2#011::k", "kind": "keywords", "verdict": "y", "reviewer": "llm", "note": "duplicate_elsewhere: same clause in AI Functionality Terms v1-v4"}
+{"query_id": "legal/conference-sweepstakes-rules-french#014::k", "kind": "keywords", "verdict": "n", "reviewer": "llm", "note": "English query on the French rules page; the English rules page has the same clause"}
+{"query_id": "legal/esg/fy23-esg-report#053::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#022::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#006::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/leadership-dib-council#014::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/dib-sponsorship#012::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/acceptable-use-policy#008::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/security-and-technology-policies/security-and-technology-policies-management#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/password-standard#013::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/committee-composition#000::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/employee-privacy-policy#015::q", "kind": "question", "verdict": "p", "reviewer": "llm", "note": "chunk starts mid-list; the earlier consequences are in the previous chunk"}
+{"query_id": "legal/privacy/dpia#014::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes#026::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/career-development/igp-guide#001::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-corruption-policy#048::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#001::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#019::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/parental-leave-toolkit#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/acceptable-use-policy#012::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/esg/fy23-esg-report#026::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#013::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/ai-functionality-terms-v2#000::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#007::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/1password/setup#000::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#012::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/enterprise-applications/pmo#013::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/process-for-a-conference-sweepstakes#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/password-standard#009::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/career-development/igp-guide#015::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes#015::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/esg/fy23-esg-report#021::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/readmes/renz-santos#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "communication/chat#029::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/self-paced-learning#009::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/time-off-and-absence/leave-types#023::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/workspace#054::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/linux/setup#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/dib-sponsorship#037::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/sentinelone#012::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/readmes/derek.isla#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/parental-leave-toolkit#012::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#006::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/offboarding/offboarding_standards#004::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/vpn/troubleshooting#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#004::q", "kind": "question", "verdict": "p", "reviewer": "llm", "note": "points to 'the issue template' but the link itself is not in the text"}
+{"query_id": "legal/policies/website-terms-of-use#010::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/self-paced-learning#004::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-corruption-policy#054::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#000::q", "kind": "question", "verdict": "p", "reviewer": "llm", "note": "the next chunk ('How Membership is Determined') answers it more fully"}
+{"query_id": "people-group/offboarding/offboarding_standards#019::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/marketing-collaboration#008::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#016::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/marketing-collaboration#014::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/1password/setup#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/committee-composition#004::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/linux/security#001::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/committee-composition#000::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#004::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/password-standard#007::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#003::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-retaliation-policy#013::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#013::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#016::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/conference-sweepstakes-rules-french#010::q", "kind": "question", "verdict": "n", "reviewer": "llm", "note": "English query on the French rules page; the English rules page has the same clause"}
+{"query_id": "legal/gitlab-related-party-transactions-policy#014::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#045::k", "kind": "keywords", "verdict": "n", "reviewer": "llm", "note": "no country named; 6 pages have different statutory sick leave rules"}
+{"query_id": "people-group/acceptable-use-policy#019::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/sentinelone/setup#007::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-policies#049::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/ai-functionality-terms-v2#006::q", "kind": "question", "verdict": "y", "reviewer": "llm", "note": "duplicate_elsewhere: same clause in all 5 versions of the AI Functionality Terms"}
+{"query_id": "communication/chat#017::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/agile-planning-terms-v1#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/password-standard#004::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/the-gitlab-test-remote-work#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#024::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#003::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/acceptable-use-policy#022::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/agile-planning-terms-v1#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/google/groups/automated-groups#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#006::q", "kind": "question", "verdict": "n", "reviewer": "llm", "note": "no country named; Canada and Korea pages both set a dependents deadline"}
+{"query_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes#036::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/enterprise-applications/pmo#004::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/people-ops-tech-analytics/people-analytics/office-hours#013::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/growth-and-development/finbt-mentorship#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#003::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/sentinelone/setup#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "finance/committee-composition#012::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/ai-functionality-terms-v2#009::q", "kind": "question", "verdict": "y", "reviewer": "llm", "note": "duplicate_elsewhere: same clause in 4 versions of the AI Functionality Terms"}
+{"query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#000::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/inclusion/engineering-initiatives#004::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/agile-planning-terms-v1#002::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/anti-retaliation-policy#010::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/1password/setup#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "business-technology/readmes/nitin-garg#001::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/remote-benefits#028::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/time-off-and-absence/leave-types#022::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "company/culture/all-remote/workspace#030::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "people-group/learning-and-development/self-paced-learning#005::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#041::k", "kind": "keywords", "verdict": "n", "reviewer": "llm", "note": "no country named; 4 pages have carer's leave with different terms"}
+{"query_id": "business-technology/readmes/derek.isla#004::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/corporate/systems/1password/setup#006::q", "kind": "question", "verdict": "y", "reviewer": "llm"}
+{"query_id": "legal/privacy/dpia#002::k", "kind": "keywords", "verdict": "y", "reviewer": "llm"}
+{"query_id": "security/policies_and_standards/security-logging-standard#014::q", "kind": "question", "verdict": "p", "reviewer": "llm", "note": "garbled table; lists the fields but marks them 'No - dependent on log verbosity'"}

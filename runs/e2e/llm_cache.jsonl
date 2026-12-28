@@ -1,0 +1,332 @@
+{"key": "gemini-3.5-flash-lite:answer:195ff3d5d47c45b422226066bf040a2ea0cbfc7eb13a5da3d6d1953a48cd7944", "value": "If you have questions before your leave begins, please contact leaves@gitlab.com."}
+{"key": "gemini-3.5-flash-lite:grade:0c051b242ca59a0f0564f4ee646d86b0fae027af83bb8924dbddbc5559ed5b5e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:7d41e5edf36a17f846993dfd4dde04cc243d475cc000c29d53190d51ea1e427b", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:82a10f392fa56fe7b35e14682f2bd7616bdfb17937720813223d17b6e82bbd8a", "value": "If you have questions before your leave begins, please contact leaves@gitlab.com."}
+{"key": "gemini-3.5-flash-lite:hallu:640244d8f4fd6ef9af519127322187775c6cfe63f9b9758c0cad1509af9322fd", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:08ac61c10abd1c64b3cd0c11bdd2b1b0ff05a058613229686dca9def7226ea72", "value": "Security patches must be applied within 7 days of release."}
+{"key": "gemini-3.5-flash-lite:grade:fd72718c78049d76a6fd9377513e93bf76c070ffa0d3f03178ebd18ca0b620a3", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:037204b18b457a7dec879df8b9bde60b584adad782d1b15ba5147d1f60a5e1b9", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b4dab085fa038e87f2180c24f4144d1beba5f8df93783b6bf79b931e5b271268", "value": "Security patches must be applied within 7 days of release."}
+{"key": "gemini-3.5-flash-lite:hallu:355cdd2a9c80d4c1eae78bf96158a814d5a047464f567ec26d1c0aa2bf3a1b8c", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:17e4754e8b88efb5e99920cf496648261f17f0609f2f0098a7356e6c6adc6c76", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:grade:443d82b18d955f42dc70c239c14d6b2aa8fb501f89b53749a82b7e527ff7d4e5", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:bd0f13d1c397e9de691045c24b07ddaafe4e6b44201a4f63bb97728cbc41dd30", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:answer:018bf3c7772496ef5674638b24864d1e5dba2cafc92bf0841b02a381e912b33e", "value": "You must provide as much information as possible regarding the prize(s), such as the number of prizes, size(s) available, color(s), technical specifications, and brand name. The rules must clearly describe the prizes to avoid interpretation or confusion. Additionally, you must know what prizes and how many prizes will be awarded prior to creating rules."}
+{"key": "gemini-3.5-flash-lite:grade:9e63dce0993129faa4c652bcbd534089db6bdccad99817d3e5fff21f938bd442", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d0992207af1402fc4bb0c3ae0f75a6a96a06ded66e858639b46f61cb429785db", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3588fe10d7d8ffc106b56ddc0033503c95ac2f2c76071409d026b1a9bce8de61", "value": "You must provide as much information as possible regarding the prizes, such as the number of prizes, size(s) available, color(s), and technical specifications. Additionally, it is necessary to know what prizes and how many prizes will be awarded prior to creating rules."}
+{"key": "gemini-3.5-flash-lite:grade:66b2d99bb8573b4cf19d7ac243aa6795e8eb69912c6775ec6f25d12ad2832ca6", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:6a71c1fea1a392b9698c661f7d6c90b42b82bf024a29a16f3a8e11054bc60620", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:52ed39454b93b0755d4769ed2fbb7563616bc82a6e9dd42cbc7b8d1820a0ab28", "value": "Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs."}
+{"key": "gemini-3.5-flash-lite:grade:79b609e3f29739b8c3f979fbe8f245fb18ce986d958c114ac57b0bb9e3545e35", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:5b5443408028c532e949b8003d085723e040035ec7202febb040e0a02a28ab76", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3ef157271ee999a7dc731baa19bd5d8709d4629f26223b33e3c0746dc573abd7", "value": "Full-time Netherlands team members receive a EUR 150 gross monthly medical allowance."}
+{"key": "gemini-3.5-flash-lite:grade:e7f6a4a0a20e5a436e1b8577fc362737c2f53e42d561903fe962987c1fa58b5e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:8904817e6312ed869a7a614dbedf90febc29a699b9a210c82b81bcb5c6c1b234", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:efca31cf49f32b7d15b6834c05701e6f954dbe72dd1b39c9620437f97c40fda5", "value": "Based on the available documents, all third-party applications that house GitLab confidential data are required to authenticate via Okta, effective FY23 Q3."}
+{"key": "gemini-3.5-flash-lite:grade:64fc913866235644faed2f92204ae64ff4c21ba1b5342a10bb521d0d8cbfe52d", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:deee886b3676c233d65e83f0938b308ec6592584468beacb47ff17282a97b20f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3b3581cab3fbd1f88f4f6565b8c312b83a33e36e73d874af3f20600198bc1fbf", "value": "Effective FY23 Q3, all third-party applications that house GitLab confidential data are required to authenticate via Okta. Security Notices will be required in all cases where Okta is not supported."}
+{"key": "gemini-3.5-flash-lite:grade:9df5c5a25fb6c6ccd5eef12c7cccbd6087d11ff17061be42ce1eba16b2fb2062", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:06eb96e51174b2627ebbed5a756a6f3f1a5d97fc160b493f1ae54fee46fa5eeb", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:66161581bcffab43972615ee8e2e40b5348a7aa32fe39a3bd58a0e47325f87ab", "value": "If your admin account is not listed, click **Sign in to another account**, choose the `gitlab.1password.com` tile on the 1Password website, verify that your `{handle}-admin@gitlab.com` email address is shown, and type in your master password."}
+{"key": "gemini-3.5-flash-lite:grade:384a3caacc8636e005811b0f61b3d8de89fab52944909b2f884ec00fa02771f4", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:424af2eafaf399f16818a26665e0ce0ad16f48528b5e79da227c47a6a632e4c6", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4d324c5a865b4c17cdc2fe4e8ae987551e22645f7d87023804b58a3cd7704e7d", "value": "If your admin account is not listed, click **Sign in to another account**. After redirecting to the 1Password website, choose the `gitlab.1password.com` tile, verify that your `{handle}-admin@gitlab.com` email address is shown, and then type in your master password."}
+{"key": "gemini-3.5-flash-lite:grade:b4ebd93f9fab67984858282e49fb594bc9261aae97be86483f426adc52c61348", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:3786b1033d6738cc79ff49c4c6d26f9ce0df6927577b77b8c11d801d66268984", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:e6edb138de34ee21268285bbe50357431a3119f10f4776c0c7f805631f4c39c1", "value": "Executed winner declarations must be retained for 24 months after the winner is confirmed."}
+{"key": "gemini-3.5-flash-lite:grade:344b39f5303ace71a45c0f43831fe065e15cb3080fc2d0efcedf4c8d3d3f19bb", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:74dbc0d755637d1f276af2654df04f4c6d8ff08f5c1cea0865ec8281d7e4ef06", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3942f32f3268eb209417523346abe36a12222b11e0d0d8e972a4ac2d0f26f772", "value": "Executed winner declarations must be retained for 24 months after the winner is confirmed."}
+{"key": "gemini-3.5-flash-lite:hallu:f6435a123318e871773b729d0eb7894b7f3a101e3d76215790c237683b20391d", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:59d2b7b367ce8dbfaed21d58926f62c8fd99a92f4b5c819e75528e6fdaeae34d", "value": "To force-close and restart the NordLayer service on Linux, enter the following commands:\n\n```shell\nsudo systemctl kill -s SIGKILL nordlayer.service\nsudo systemctl start nordlayer.service\n```"}
+{"key": "gemini-3.5-flash-lite:grade:78a2d612734f81c3089e3daeac2783759444621d0983988af746afc96821f6c4", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d2910011ae5dd67a471915b8c657ecc15d32e6cc71c3ba88a4791560550ceac1", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4c9bea7ca5080cb745be17c32c42572fbb1a6ffb4843cdd57f381b72752a2532", "value": "To force-close and restart the application on Linux, enter the following commands:\n```shell\nsudo systemctl kill -s SIGKILL nordlayer.service\nsudo systemctl start nordlayer.service\n```"}
+{"key": "gemini-3.5-flash-lite:grade:04ae7072a27acf3a1aad4bb9f3731d54a75137e6d2835fd1ed38bf1e7b1b2ed7", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:228ab2b819ad1276e575f84e1012048ce70d9b6d3f6334b5d35496eae8baba65", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:d190b9b7eac3ad963ded3eeca27c2ea8caa608350aef9cbf0c2e693b1cb492c6", "value": "According to the core governance principles, the data warehouse is built on technologies like dbt and Snowflake."}
+{"key": "gemini-3.5-flash-lite:grade:caa042c99895716be80d8d5e6ae67847bd50f7345f73fb078bf63f315fd8164f", "value": 0.5}
+{"key": "gemini-3.5-flash-lite:hallu:27c0458af373e2590cad35c98c0777ba5d1047b00fc83e7c2f29b806c7eee077", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:fefbd93ac0fd3765cd88e5567eb61aa0430a2d75b510f479b0a093aad2991f3e", "value": "According to the core governance principles, the data warehouse is built on technologies like dbt and Snowflake."}
+{"key": "gemini-3.5-flash-lite:hallu:1b09eaa4816a1b176c5ab03ef9196cecd60638c3473796a5f74873df363b9bb6", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:0c7a40f63d219a639d81eda7a3b2f65331b816e5c5aa0c7be0017b88ecc719bb", "value": "The Anti-Retaliation Policy applies to all officers, employees, and direct and indirect contractors of GitLab and of its direct and indirect subsidiaries (each a \"Team Member\")."}
+{"key": "gemini-3.5-flash-lite:grade:d41f1ac1f26947d14222f270f36f4ed918b13f542c7db1d37020ec50bc6698d0", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:596a8d1a31f7cdc94bc208160152c2a6994160de144effc95767903d28e70a99", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b149fdfe0ca1e1108f4e387bc8e492825374c499538b895c53aa4d3629ce33a0", "value": "Based on the available documents, the Anti-Retaliation Policy applies to all officers, employees, and direct and indirect contractors of GitLab and of its direct and indirect subsidiaries (each a \"Team Member\")."}
+{"key": "gemini-3.5-flash-lite:grade:cf775604a62b23095cdc124f8ee5831a9189b4c2581036fdc194bf0aae9ef4e7", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:76c6804339ac507c7bae3a78ef67781e3581088d720543181cb85989bc3c771e", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4f46eb4ec3d36fc9abdacb29593c1cd8b06cceac3b47820a9b9cea5f500fe0de", "value": "The Security Governance Team is responsible for conducting the annual controlled documents review."}
+{"key": "gemini-3.5-flash-lite:grade:179ff2ff1112e7901568bf5a12ed648149489c093f96a19d548309b9603529c1", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:69b4df286d4c6ca453e2e56d646f172fd50224b8090264839f8345c5cee0be39", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b5c385b8c8eba51d25028636be3424af63d4cb6be43b07c75c680990cc889db5", "value": "The Security Governance Team is responsible for conducting the annual controlled documents review."}
+{"key": "gemini-3.5-flash-lite:hallu:dce3fc0e857bf95e05a016a8effd9f0bb901fdcef11de51ba0ef111608d3a64c", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:7f4f92c9862018ff92c40395e8e6074c3fe28701e7c5016ac870d87ebe88e753", "value": "The FinBT Department launched its limited mentorship program pilot starting in Q1FY24."}
+{"key": "gemini-3.5-flash-lite:grade:5154ccda5594aed080f58cbb18c41a008a76a5d0e737fb19fc50d98e85da5d5b", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:779a3e5c6d86d98d23ef87b4d49d637fe667169eed99567d005853e2c508b296", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:791d50e83382e6046bd18a5a6d938fe642276982874c9ee6e3d44aa8c47716a7", "value": "The FinBT Department will start its limited mentorship program pilot in Q1FY24."}
+{"key": "gemini-3.5-flash-lite:grade:526b8c81ebbfaa31c01c3bb1f5a5c05264499635c887ba97dee146afd6206092", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fc73df05874305aa42b36e96ae6fd004cf61767ea3d3205d4abd228592e542d8", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:79ce71142dcaa68223959307c7bb23b6f95026947ddd5d326a8570e7d0fad1bd", "value": "A Data Protection Impact Assessment (DPIA) is strictly required when the level of risk to the rights and freedoms of natural persons is deemed \"high\", or for data processing that is likely to be high risk."}
+{"key": "gemini-3.5-flash-lite:grade:d9c2bca69215ee0d3e9812ef72740325f7fba9f534f016d9ce6d3022488ed841", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:0b70af5dad48bb40bf4d26b739ad211bfb87f84af11de5ec62c50ba91ca6c568", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:901ade6d108127d2b505d8b78b62d50688e094ac25936eab41bc8439ecc92515", "value": "A Data Protection Impact Assessment (DPIA) is strictly required when the level of risk to the rights and freedoms of natural persons is deemed \"high,\" or for data processing that is likely to be high risk."}
+{"key": "gemini-3.5-flash-lite:grade:7978f352c2ff211d20f445bad87c966af4c1ab6ea91d4275a8ecb33209dce6a7", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:edee2371220a06d6f618632d4da81a5e7b073b0748edcc8f53de83081fa65616", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:45620802e0c71e6e460f2321c93b439f7854a3be58b10b11bbf65cc6aafc6e54", "value": "Yes, neurodivergence is considered a disability, which refers to any physical or mental condition that limits a major life activity, or a history of such a condition. This includes cognitive disabilities like ADHD, Dyslexia, and Autism, as well as mental health concerns and physical conditions."}
+{"key": "gemini-3.5-flash-lite:grade:799a47fb4b09c730b6ab4e2bbc8a332e02c74fb7c5dc12aa0846f16bf44e81a9", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:3168245fd435be0155895223833b88d7dcffeedf7f32cde48996c87eec15d535", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:2e148fb968365ddb0245a2acdfede85424e26b38114ad24b507759ebfda18dbf", "value": "Yes, neurodivergence is considered a disability, which is defined as any physical or mental condition that limits a major life activity, or a history of such a condition. This includes conditions such as ADHD, Dyslexia, and Autism."}
+{"key": "gemini-3.5-flash-lite:grade:b5c60c86518822036c48f62c3f4e5f6ee0768c6d592e582ef26fa3bbd64fe58e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:433c9a57ed85dc212b234eb242d67c0150e572b1db08875570abd6a07b9a35aa", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:65572ff3460280cd314ae6fd64ae211572abdc359fdc40d03c28c007cc5cba3b", "value": "Questions intended for use in a survey or quiz as part of a promotional game must be submitted for review so that Legal can understand more about the promotional game, what rules may apply, and what language to include in the rules."}
+{"key": "gemini-3.5-flash-lite:grade:c52e8fe58ae753170186af72b12c5bebec7078f0476958b5474677a0c533c77f", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:2380f07b293a6b750f1cf6d5b69766431b118809fb9bbebde506e708926f7978", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:10ad83a7dc8a61c7e024b3e0a165c476cbd1a601030663a505d59e5692e8093e", "value": "When including a survey in a promotional game, the questions intended for use in the survey or quiz must be submitted for review so Legal can understand more about the promotional game, what rules may apply, and what language to include in the rules."}
+{"key": "gemini-3.5-flash-lite:grade:9a8bec34365a86aa5492e1a3cc48c97e138fe4907aa5495b98c5bc09977bcc42", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:ed1a5bc94b8703f26c08082e7b191e3dcc891a32bdaec26270b5440681a1a018", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:562967b1c05b69d37e3ccdf518d56634e9dbb12a158775f63e626efa5e90dea6", "value": "The email address to register for VHI midwife support is midwife@vhi.ie."}
+{"key": "gemini-3.5-flash-lite:grade:0ae00e25f606600bc26b4dc3379cec1fc2363d1df27d0bc960d40f11853713ec", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:3228c2c59ff73bdfaa1d32c0ca4bca78f11fdb6218a75f94c267790f8eca5013", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:5ec48d4be72891271b6d0e88f8e83859e460c0303dc8144be0ba539af196c7a2", "value": "To register for VHI midwife support, you can email midwife@vhi.ie or register via the VHI App."}
+{"key": "gemini-3.5-flash-lite:grade:4873b173938a3f5759e8f6678c48cadc3c14daa07dd92cfa3ae957e993b0fd4c", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:02432c94653c744e9204e4d3f87e8001ca0a62264ea1e49db441598961ca0da6", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:a1e69c23a82be86e6ef57c1de04e1e96b968bf483b17d057edc7d5216b07190a", "value": "Review efficiency can be increased by configuring the `DANGER_GITLAB_API_TOKEN` in the forked project, which allows Danger to run and suggest relevant reviewers among other helpful content."}
+{"key": "gemini-3.5-flash-lite:grade:c45cce204b97385a05154865ac9ec3dbf42f64a3a02bd00878a7b64dd48c8918", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:0ec1cd8829a64bdf48fdbd165f24b59015910c916b586119ab72b7639e150680", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:876018392eeebfef075a26676650fd9dee5480352ebe5ef32548e40984f3297a", "value": "To increase review efficiency when creating a merge request from a fork, we suggest configuring the `DANGER_GITLAB_API_TOKEN` in the forked project. This allows running Danger, which suggests relevant reviewers along with other helpful content for the review."}
+{"key": "gemini-3.5-flash-lite:grade:6571b3c3166e15da1c4c883fd82c60b4935eb0caf0883b1babae889e4d2f6e57", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:48a0f19b41de9d1dec96a87483ea873988186f8f2c7e66079fb520b4846a3a58", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:14718786f55925f5a55ad2d78e118b74eb571520f67877ef1b16931bb1c666b2", "value": "You must open a Policy Exception Request to use a non-company device. While this is a temporary solution, the non-company system must meet basic configuration standards, but a Microsoft Windows system is not allowed access under any circumstances. You should also see the lost or stolen procedures for additional information."}
+{"key": "gemini-3.5-flash-lite:grade:eca3c3dc61d56ca098f3288df40d936fa4c08b13101f5aa50eebefdc18e10c81", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d80e246d9383e06898f4cd844ee6b9fdff209bc1204219043ceeb3bad5e94d79", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:bdc6a30cd934e9238e022bc13e0510e32b17dc0ea2e1c0f9258ceefa6640aaf2", "value": "If your corporate laptop is unavailable or unusable due to loss, theft, or disrepair, you must open a Policy Exception Request using the exception processes for using non-company devices. While this is a temporary solution, the non-company system must still meet basic configuration standards, and a Microsoft Windows system is strictly not allowed under any circumstances."}
+{"key": "gemini-3.5-flash-lite:grade:f5506a600f604472cac592cac8d938e62e4e5378ff7f8a04dad7adc855febcfa", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:0c47ea618ffe981c3f15c82df6ceba0bc6cc9e22134a3977822794663f03d3b8", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:542917f55ab190bf33cb200e339b9012e3e2dd3c86c912474f21dee96bca533f", "value": "The Disability & Neurodivergence TMRG advocates for physical conditions related to sight, sound, and/or mobility, as well as mental health concerns and cognitive disabilities like ADHD, anxiety, depression, Dyslexia, Autism, and other cognitive disabilities."}
+{"key": "gemini-3.5-flash-lite:grade:fa1f161109ab67d47c6507097f284c09861acf51e257f8b9a3580e7949129e39", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:b74294f3a3a126f54e8da53908ab2ff2ae98b6482b5fcb6580489403add172ba", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b0d0262fbbf253ef39dcb6509088d63553ddcfd41f25ffcff5a406e47be2a584", "value": "The Disability & Neurodivergence TMRG advocates for physical conditions related to sight, sound, and/or mobility, as well as mental health concerns like ADHD, anxiety, depression, dyslexia, autism, and other cognitive disabilities."}
+{"key": "gemini-3.5-flash-lite:grade:f7e9f027440c13e3c986222e3e075338ed16f9a07486c0f175f0443ff40f9a90", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:1601ea25362ae1037dad91e3e7856a033b85ca08a2bc465d2ab1d53ad7a407a8", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:36adfa4df4e5d34022ae621396f505a1665db8244095b02a52e3f352cdf251a3", "value": "You should use an external keyboard because laptop keyboards are engineered to fit the laptop rather than to be ergonomic. An external keyboard allows you to adjust it so that you type in a natural way, which reduces strain on your wrists and fingers."}
+{"key": "gemini-3.5-flash-lite:grade:ea6e4ad65fb4d20ec32526696095eba8ded5ea443b8ce81951d1612935103dee", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:988c72f76bbcd52660e361b831d3a194bd811598ac751d66869fd99121d2e069", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:65db42a9a33a45a52874f8bfd6a459095050a026c36da37cae581cc2f513566e", "value": "You should use an external keyboard because laptop keyboards are engineered to fit the laptop rather than to be ergonomic. An external keyboard allows you to adjust it so that you type in a natural way, which reduces strain on your wrists and fingers."}
+{"key": "gemini-3.5-flash-lite:hallu:ac309134b1b1843c6c088a4ca7d5990302314d525d5bf31ab56b08f236f129e6", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4b49fc8e7bbc4e291dabef480fe6f5a4d015a73772edffc6401a03966cbe162f", "value": "Employees should review and refresh their Individual Growth Plan (IGP) in February and during the August mid-year IGP review and refresh. Additionally, Workday will remind employees to review and refresh their IGP every 6 months after their manager provides input."}
+{"key": "gemini-3.5-flash-lite:grade:c132324ad2a05d990e16a52fc2616416ef2bd87d4325f168ed7a07def85b2529", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:3f6b039a5418aa2bd3112717ce3d95a9fb62cd06ad82a0605ed116b9ed961af3", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:26b2b8712672dab91299b1ebe1d35de713b74cdc99af3e141ac2c1399e003490", "value": "Employees should review and refresh their Individual Growth Plan (IGP) in February (to review and refresh), August (for a mid-year review and refresh), and Workday will remind them to review and refresh it every 6 months after their manager provides input."}
+{"key": "gemini-3.5-flash-lite:grade:5e6f7b18427223fd034346e077305afa2ae9daaac09b40f3ee03706c9a82b333", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:10bca2188555232fe9e3ce67761421c6c22fdb971fab6a49635b9601eeb4184a", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:a9493cc4c391acf7e6aeb1316ba21d3bc3074c50e7bdba7c02800e04d23a7a7d", "value": "To add an exclusion for SentinelOne, edit `/etc/aide.conf` and add `!/opt/sentinelone/mount` to the end to ignore the SentinelOne Agent mount directory. You can do this by running the command: \n\n```shell\necho '!/opt/sentinelone/mount' | sudo tee -a /etc/aide.conf\n```"}
+{"key": "gemini-3.5-flash-lite:grade:e52f97e3dd0dec418039a8b1ec14e8d79c6d621292dcb535a909544958783656", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:e3a05423ee36b424803a2635d2903217902aa0508ed232cc59c5e5c1354f122e", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:43d0608ee54d803d3e11c7225bea7a08bd818ddd3f9f0bd7187afa3fd6123e49", "value": "To add an exclusion for SentinelOne in AIDE, edit `/etc/aide.conf` and add `!/opt/sentinelone/mount` to the end to ignore the SentinelOne Agent mount directory. You can do this by running the command: `echo '!/opt/sentinelone/mount' | sudo tee -a /etc/aide.conf`."}
+{"key": "gemini-3.5-flash-lite:grade:ea5bcca12d2aa255f4c2efc362ead198e368fce5edbd888bda242d90cadd2a3d", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:287b1520f60cebb196b7e7ebec04bcc70b2f4969c49cfb7d046268fdebb78ef3", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3ff3547ea9ce63bfec5d6660218670e0805ec3766981f62bb4a425b798997c28", "value": "You can find random one-to-one coffee chats by joining the `#neurodiverse-coffee-chat` Slack channel to randomly connect in a \"donut\" coffee chat."}
+{"key": "gemini-3.5-flash-lite:grade:eafb01a47b16f1b9e2525cb868999d6ba8df50d9e86d70234db9860e1e411986", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:60361f997892ad3cf1b984ebf674917b908ee3954da5caffdd7a473957cca6d2", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:c5b56793e814b979ae6ae380ab767c05647dd87164889a07926661b291076e3d", "value": "You can find random one-to-one coffee chats for neurodiverse team members by joining the `#neurodiverse-coffee-chat` Slack channel in a \"donut\" coffee chat."}
+{"key": "gemini-3.5-flash-lite:grade:be9f5d6c370125f225863d36c736d32f4c01c9fb78cb6ffaff672ddbc1b40bcc", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:93259d33448c1d918e2b25b75e5bf736e1a5b39a515fbc84a82c4d32602b4b78", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:ea0443f21b03fc77594f1bce643d5d075348cd3019c87b85cbc487b6f6b830dd", "value": "All departmental offboarding tasks must be completed within 5 days of the offboarding date."}
+{"key": "gemini-3.5-flash-lite:grade:44218c53563fb9c48eaacd83baec20cb88889daa6643b6798a19412f6478e191", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:181d8a25d19895b4cb2ec4181755bafa4a642177f934fd168828e7adda8a2b2f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:234de45619f5bf6399df971cbeef0913e1e78dc6e315ecf071667f425b9d9556", "value": "All offboarding tasks by all departments need to be completed within 5 days of the offboarding date."}
+{"key": "gemini-3.5-flash-lite:grade:873958ebe2fad3c13e25e5e8a25cd6750e714dbcb54ac7ad42f63a8b764e18ce", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:0325332a6426f3ecbe12f26b75889c18a3b1f34391bc7ffad36e2b2aafd90072", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:0cf833074eb64cc7b46be6d7a64e9fa292d5f0843e89db020da626389c40f430", "value": "Yes, for laptops shipped with OEM Windows, you may want to make a full drive backup (e.g., using open source utility Clonezilla) to an external drive before installing Linux."}
+{"key": "gemini-3.5-flash-lite:grade:c8d44e9c02259d296fd4b0847de1280b41923de12da30dc62ef4fbb2f1e5e13e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fa507ba15842b4e4d3986a1ad53c21aa814694eeca785eb87d9738e39b64f2bb", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:fe3c3e40bcbf3525ce2ec011012e94ba0b4da0dd711e7b447a4c0a8844c81291", "value": "Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members providing technical support are permitted to migrate RED classified customer data solely to their GitLab-managed laptops for active customer support cases, subject to specific logging and prompt deletion requirements."}
+{"key": "gemini-3.5-flash-lite:grade:4202519cd0991515efec0c24fd198b61850519670d239fb8b9e98b8c90bc1dd1", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:f3ba832721836e4465d3aae512dd2c9dacf7b033df81efaa704a22438e755148", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:409d1f92cd2b216579870569472a04af5bce5ab3e0ac1655ed9c541eebf3e544", "value": "Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members providing technical support are permitted to migrate RED classified customer data solely to their GitLab-managed laptops for active customer support cases, provided the data is promptly deleted upon resolution of the case, all activities are logged in the ZenDesk ticket, and it is permanently removed (including emptying the Trash on macOS or using the `rm` command-line utility)."}
+{"key": "gemini-3.5-flash-lite:grade:2922f0494d31ffc8d0a2b400c1c279776c840c5e74f621f8b00e0ef340b63f83", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:53737f982fcb5f2e037261f16b3f0332abb557d9b75804490cf0acc5e9f309e6", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:0e2b218c3575d06804eaffbdba14c14fd7db6edd2edbd92eb110987913631cdb", "value": "Any questions on how to record transactions should be referred to the Chief Legal Officer."}
+{"key": "gemini-3.5-flash-lite:grade:7e8e2184791bcf2324c5d7b76f37695b1253a9a84d02c96d3a35bb38bb77b2ac", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:f966ab04621d727a9b3394afc13cb1c783a84d809d56c424a21acab0c8acbc21", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:fc9a81726924cb70ebe14e05bd7b7f13f31b9ffbc04a5b4ec4a70bbb88cc8f4f", "value": "Any questions on how to record transactions should be referred to the Chief Legal Officer."}
+{"key": "gemini-3.5-flash-lite:hallu:1df8962984a32d8216afa32097e78c880095b74cef1a0639bf691683fabfdee7", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3c558f44847d6d4319e144730b083d545e14df18eb809d1db47fbb798f025c1d", "value": "You can send feedback about your parental leave experience by emailing `leaves@domain` or by opening an issue using the Parental Feedback Issue Template."}
+{"key": "gemini-3.5-flash-lite:grade:509a492659e4f21dff5ec949a76be2654001a6098711ba2befcccaf5710df716", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:51a263288aba4aa508f06bdbc0a6c2796bb3c5ee8c457dcc8688e56173868a26", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:691c583776dbdd0dd8acfb65c9dd3b63a83336bc774a87880ad60b752e2c163d", "value": "You can send feedback about your parental leave experience by emailing `leaves@domain` or by opening an issue using the Parental Feedback Issue Template."}
+{"key": "gemini-3.5-flash-lite:hallu:b24e556d033a114d24214621aee44da84f2c7f1f1974913aa6edb36deb73818f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:547f94f775a7647efba9299b10e4a84efa4d190eba5ad962be2a00374c5b1965", "value": "From the Apple menu, go to **System Settings** \u2192 **Lock Screen**, and set **Require password after screen saver begins or display is turned off** to an appropriate interval (immediately is recommended)."}
+{"key": "gemini-3.5-flash-lite:grade:0eba43eb90de0850dcb722269a5c399d14d27ad3b7969ba1b0cdd60cef3a3244", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:ffedd8fc6de51cea2716e2753d0f6f618890671b0ec41336b9752d789c005922", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:d373c36dd8d1dd5b6b4492cc5ad4bc472d4bc5de6bc89db031c36245642fb1c7", "value": "From the Apple menu, go to **System Settings** \u2192 **Lock Screen**. Then, set **Require password after screen saver begins or display is turned off** to an appropriate interval (immediately is recommended)."}
+{"key": "gemini-3.5-flash-lite:grade:f610d1d2dea6334e987fd825915b192cbd100f821ef2efdc3b883688caecd30e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:776d9ce002648b9689e1e76def1b37766d7c25f8300f0146f78dd44bfbbad208", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:887b4ee59e7b1827c2ae2124ca28f69459d360e1ffb40f47a5ce757a68db0149", "value": "Based on the provided documents, you are entitled to 5 days of paid Birth Leave (100% salary) to be used within 4 weeks of birth."}
+{"key": "gemini-3.5-flash-lite:grade:db6ac0f91605d888dcbbfc8114d34ba32176e3fe42a241a09068631eb60d3fc8", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:1f041ec9af475e86fce016abb14ce0f35b0a1f4fcb67775d97568b09a51eb18f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:07ca2995389ee0cd2e5b15ef0b0ba5d15e5c661963a683b9709e4abb90668df9", "value": "Based on the provided documents, you are entitled to 5 days of paid Birth Leave (at 100% salary), which must be used within 4 weeks of birth. Additionally, you are entitled to 5 weeks of paid Additional Birth Leave to be used within 6 months (at 70% of the maximum day wage)."}
+{"key": "gemini-3.5-flash-lite:grade:4a879a2f2ebe817d4091baa83630faff60478334c49bde5f8f07606ae6faccf6", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:692a4202f3a496b1c996d1a092f0b9832702ed52dc452812dec1c9b55aa694ce", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:56ad8dceb6860a15bbfe9bb4798fe828a0a5bb1151887ca53aaa1021e692b659", "value": "The official English language rules are permanently hosted \"here\" (with translated versions hosted for French and German), and they govern every sweepstakes. You will need to create a new page under the GitLab Sweepstakes page for your Official Rules, add a link to the list of Current promotional games, and link to them from the landing page of your entry form or promotion. Abbreviated Rules must be present wherever there is a mention of the promotion or prizes."}
+{"key": "gemini-3.5-flash-lite:grade:543e7a2d991c94649ca5718608b1137e6b00c2de4e3f4bc58a084436138b4bb7", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:5dd594bb80c3ea7dfac58f7f2ed02188fb3fcc1da81e6348b6d5498bcd032157", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:45d5cab82d974246a87ed8a02ff30e635d39cae6f721cdf744dd8735378f31ad", "value": "Based on the provided context, Official Rules should be hosted by creating a new page under the GitLab Sweepstakes page and adding a link to the list of Current promotional games. Additionally, the official English language rules are permanently hosted online, and translated versions are permanently hosted at specific links for French and German."}
+{"key": "gemini-3.5-flash-lite:grade:feb51a780e4374ee32381ac99c8931e052faf84ec71d333d071a7c59a95d2a32", "value": 0.5}
+{"key": "gemini-3.5-flash-lite:hallu:6b6b4c5f0226d81337b79f6b4472ae085bd0a6ecd47ab8212aa7bf44a1f85f48", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:cdebe45b99940743426daa703818136f2a12757ddaeb187561ef41f7e3c36231", "value": "A score of 10 or lower indicates that there are significant office-first strongholds preventing the organization from reaching Phase 4 of Remote Adaption."}
+{"key": "gemini-3.5-flash-lite:grade:50b76eacf30f5c943208f0462af6b279de18fd5239258306c6b7180df9ba6bed", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:8773d0b8c2840dc93e3f14366b20fe6c394e0ba993e0902d798df9df01163411", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:e78b1f665747b961f516a26ebd68fb51762c73195ce738c55b20449b45742d9e", "value": "A score of 10 or lower on the test indicates that there are significant office-first strongholds preventing the organization from reaching Phase 4 of Remote Adaption (Intentionality)."}
+{"key": "gemini-3.5-flash-lite:grade:a15435adccb4c48b8bd7a14e1a21ea625e3e13b32bcb44c262a23642de04fae3", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:c2f497a71e39a96fb2bc3a74cf0e680ad813b2de6150f6babc3c35d253547cd1", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:39edcfdb7232cf8a0219e9032292f56321e87bf08f3047299ab390ec935040e8", "value": "You should email your appointment details to total-rewards@gitlab.com."}
+{"key": "gemini-3.5-flash-lite:grade:d2e9ff9e6fad436026031e66c9c3c47a6706b3251e84e0ed69e330688f09a73b", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:f53c6a53870948be3d0433fa841f19a8978f4ec3028978e9387f26ef04da7c98", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:1fff7c2efcab2d9148fc134cf4428aad2b43374877898e2c5c7b134fc95aa4a2", "value": "You should email your appointment details to total-rewards@gitlab.com."}
+{"key": "gemini-3.5-flash-lite:hallu:a7606ddca5e7015a361a4b11995f90f610023bd1cf56161d3dfaa1c88fbc75aa", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:35193b2535f193a8283a9d40d2e101fe1109b9effbe95b3ca39495248ac10c05", "value": "The IT EntApps Leadership meeting is held weekly on Mondays."}
+{"key": "gemini-3.5-flash-lite:grade:693688eac425f8a537f10ad2202b969a3cfdc5904c68e913b4a38f42dcb1108e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:36f525d21cadf5c62d86b82e7f1bc2ed59fb8ce4203ff99609ba4498981a07bc", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:66f2279156bcaf38b131c63c0820cceeb09ffb4fd69923437c3f0987b9ef9b20", "value": "The IT EntApps Leadership meeting is held weekly on Mondays."}
+{"key": "gemini-3.5-flash-lite:hallu:96fe44693faa519eb281d4736201b91b6985a37659c296daa5685910e5b089eb", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:0b81fa5b6519958225b8b3a18646eb21b7816392993376cd03771ca487158ff1", "value": "Based on the provided documents, a team member must meet a minimum of 6 months tenure."}
+{"key": "gemini-3.5-flash-lite:grade:bb15a4d766ac61d80759f9a69560231611526ac3aa696865a025ace8d71d5e39", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:12488cabdc91a7338582b1b680211298086f041da8a259e2bfe8d3277911c5cc", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:answer:1a8245207848c558090c5b945570944a532e77d44bbb22eb0e404b4e1aa1fa10", "value": "To be selected for the Leadership DIB Council, a team member must meet a minimum tenure of 6 months."}
+{"key": "gemini-3.5-flash-lite:grade:08627c71c61522b8dd8453b48e4b1894c5ec330a1d98e4f9def141591091264f", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:38502652f762c344d6787774741e7331bf2fa942e815bf8ae8fb5936004e5f3f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:93b18ac27aeb5a60fb2a110fc8d39431f9589d6fa9bc6687b28fe32554cf7363", "value": "To sign out of your normal user account (`{handle}@gitlab.com`), click the three dots next to it and choose **Sign Out**. Repeat these actions for any other accounts that appear, such as your personal 1Password email address."}
+{"key": "gemini-3.5-flash-lite:grade:6dab990c183a6f9cb66318981a51b3848d9f95fb97a5df61b44fd171dbe49de1", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:85b507fa3ac758d1e390de91322c2f1d1c10188501d68b9642a0c3eb018484b9", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:02e5309ffb41f0bdd7ec8133bb1d2b0916de2ebd0228065e4e0f0657fb3fcfb8", "value": "To sign out of your normal user account, click the three dots next to your listed normal user account (`{handle}@gitlab.com` and not `{handle}-admin@gitlab.com`) and choose **Sign Out**."}
+{"key": "gemini-3.5-flash-lite:grade:1b68c406d2e71083ffd8da24c8c3a03d63aa9b7c4a1781800e8886c1b102ffe9", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d3fef1c1e99cf7055a4000c0a01ab7d1b83fa541d83c7d86e57c2bbc78ece88f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:21bdc2a0fb93c4f86004d36682e82a970a26a51b4bfd32f45b944fd6096940a3", "value": "For Salesforce or Zuora requests, you should choose the \"**CM: Configuration Change (Generic)**\" template when submitting."}
+{"key": "gemini-3.5-flash-lite:grade:1588fd38938f6adcda8d949b398d69a53f438371b2b493c5ebc25bdad3f81dab", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fb3986bbc0b80d092e201b57760a2d6a9412f4c3ac2b15acb193613471cf24ff", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3fca72911535aedb26aeae030f47eb390f9f050ef7bda0ff1cd51011ceb336ff", "value": "You should use the \"CM: Configuration Change (Generic)\" template when submitting a Salesforce or Zuora request."}
+{"key": "gemini-3.5-flash-lite:grade:46b15f21f02c7ddfd652a6deec5ac7c39f5e26c37263fef4aceda7c21274f33f", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:3b463434b7a9f958903f2f0c83864d509bcdaad343d143ee39987a3223b85787", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:e71b15207fc4dcea462e3520c4beabd5a7c938a06ba190f7efe564be1a179de4", "value": "Yes, the source IP address and destination IP address are required fields for Authentication Events."}
+{"key": "gemini-3.5-flash-lite:grade:ec972f88a7d6fd9b0745c64e21f536f1103fbd6c89732a9f1ed98d7f4213dfb7", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:4f2c45b04770f1fa3ee23f7c26593191af7ef97c8adfdf08d30b91a4bad7c43f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:a93101d60c4a5a1943ed79b0e3df98dc0285df0ee2e115c7282b5b884223ec87", "value": "Yes. For Authentication Events, both the Source IP address and Destination IP address are required fields (indicated by \"Yes\")."}
+{"key": "gemini-3.5-flash-lite:grade:9a8cf237481e83b63c069cdcea664419f9c11ea47a98dccf69ef630ce2ef8576", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:2fe4ad487cf2d957693c6b6004bb4e8a0b7116cd50aa4f4c0da4ae645b283ac9", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:22e8ba821b233fe0065a753523f8e399c8499de20fed8fd973161511a9b1a3c0", "value": "If you are stuck on the questions, you can keep a simple energy journal for one week. Note when you feel energized or drained throughout your workday, then look for patterns to guide your reflection."}
+{"key": "gemini-3.5-flash-lite:grade:3a3e061a07bb99def418e50e3786bd02797d0ae445258416d241aef7dc92c782", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:f8d653aec7561b19d82d9460f812510388ce81f0349e7925893092b6b2dbd21f", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:20833c63e0cc96c944f9297f9ef9dba8753bfbf2a97ecb32d130cb7520c5b281", "value": "If you feel stuck, you can keep a simple energy journal for one week by noting when you feel energized or drained throughout your workday, and then look for patterns to guide your reflection."}
+{"key": "gemini-3.5-flash-lite:grade:95caabac4d14fd475f340820275819c33563e6817eeca09cc891c3169f339214", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:039f3235ea11abbd5b8baa332d5a36f496cde2d5291a36a5c6772cc0ad9ea360", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:600053b450d7207349ccb48b06d4e410a10ebd79fd4d0461aa3e082fcb70c6fc", "value": "To avoid biased outcomes, GitLab should incorporate DIB into the development process whenever and wherever possible, question whether the AI system is prone to unfair bias or has exhibited bias/skewed data, test for bias before deploying AI features, and refuse to deploy AI features if bias is apparent."}
+{"key": "gemini-3.5-flash-lite:grade:07c9f79477ac7b4aee7c0729f26d12dccec9b7cf8dadf4b0547c163af7aefba0", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fe5f0841a07c8b3ab9c8b964f0c6f95fc473e1e4d71c5375f1c137f5d20bd750", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b8ceda281932c0fb28bccd718b2473aa99acd954b88f4dd248dd9a358925bdcf", "value": "To avoid biased outcomes, GitLab should continue to prioritize DIB when building AI-powered features by incorporating DIB into the development process whenever and wherever possible, questioning whether the AI system is prone to unfair bias or has exhibited biased/skewed data, testing for bias before deployment, and refusing to deploy AI features if bias is apparent."}
+{"key": "gemini-3.5-flash-lite:grade:e70406ed43feeaaac18032a861b22b0fd5a4266bb15170046b36b233cf28e7d0", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fb42087d296dd56fd154f39934ec3239499cd351f02fa4c8f16d2c5822909d26", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:528fbe6e2d9d5dd7e2c7fb7900c007bd3057f57574066ecfceb836ef63a2df6e", "value": "You should focus on 1-3 meaningful development goals per review period."}
+{"key": "gemini-3.5-flash-lite:grade:f60a78a5648ac9bdbaa9219037eef2e1a0e6b4ff45f5b66ca413cafe2fef3f5d", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:0ee0bd258041127d8ee02d0b7596616e7560e58b98d2e6f396c853ac9bc294bb", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:0314da2075e050ea480a71229e4161d324c0b11ea7d8b540bfb5edfd82b0a585", "value": "Focus on 1-3 meaningful development goals per review period."}
+{"key": "gemini-3.5-flash-lite:grade:6d4b22f9401af8a586cb0c59848914dbe9674ba6aaaf7878a5d54050543e3ce3", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:efafc8a1be62bbb6732fb47b90065796b8fbf89c3951c88011515ed3a8fe9428", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:1a701bf89732ced08c3704141ecb04ecd5d04751b452621705ca77e8de22f32e", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:grade:415cfd7aee6b6fe3e2f91279d85c846c58a70ebded26abce6a7a54e6c5802423", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:e0550570755c9e69552614bfb6e2f5f060651f9c91465c579fc7bb8e9e371d38", "value": "Yes, team members are allowed to spend company money as they would their own for equipment needed to be productive, with guidance provided for various types of equipment. However, any specialized equipment or technology beyond standard offerings requires pre-approval before purchase, or it may not be reimbursed."}
+{"key": "gemini-3.5-flash-lite:grade:4035c1dc83a39f89db12d3b6bb6a9da5a5f371347ad13e44c957e633aa406f1f", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:70103fa72abbe1dfcbf220d49da23445490fd0d2ab29bbcfd614a56dfb6c11a4", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:51662c1af587ae1bfb29aba64769a35b67c5d7630f46e6903a27dd185555d69d", "value": "Upon expiration or termination of the terms, the Customer shall immediately discontinue all use of the AI Functionality."}
+{"key": "gemini-3.5-flash-lite:grade:ec73d6cf6ee42864dcaee8d4280eaf5baca1bcf60398b5a78975062fa68579d9", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:dee5b2150c99d55ee24cbfc3ec0b4b498218fb1bf9df496e0644616a470c4c34", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:eaae6f234f5f4ebd43d4c64a7a441c70a5d4a1fb9cf88c3769093ca4a147fcc1", "value": "Upon expiration or termination of the terms, the Customer shall immediately discontinue all use of the AI Functionality."}
+{"key": "gemini-3.5-flash-lite:hallu:923c57430e7634057df4a74634505d6e7b8c63f7c40b7862c6219f29354b6001", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:241b019ad5bacda10132037bb11d3a034cd37ab560ad9f2367a0a1e64fb83600", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:grade:78b81b35b6502913b4e553d47fd16f0248c9f094f1905ea249a01bbb00aa918b", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:3a0ed37bde6264fc284986fe25dfb0541b3ffb6dd6a0603f81dacfeee36b4384", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:answer:70fbe31c1493294eb663201ba45081c10b2be808a3fae28106db9244ff16ba5c", "value": "In FY24, the Leadership DIB Council is focused on assisting in the creation of DIB behaviors for all job levels, actively promoting and developing key results for neurodiversity inclusion, assisting in operationalizing global inclusion processes and initiatives, and helping drive the DIB strategy at the division level including OKRs, KPIs, and strategic initiatives."}
+{"key": "gemini-3.5-flash-lite:grade:6b80c2e75054eb8c4b0cc979960fe1e519fd11679acf5dcae2ca47885ab24993", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:358e80b3606472c0b1b076951f4e1259c9dba4159a38a9472b79d031798f04d8", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4b8929c4ed9e497e44207aa7b2104552733fb5002b21e6c1cdb363072ccded04", "value": "In FY24, the Leadership DIB Council is focused on:\n- Assisting in the creation of DIB behaviors to ensure alignment across all job levels of what it means to live the DIB value at GitLab.\n- Actively promoting and developing key results for their departments for neurodiversity inclusion.\n- Assisting in operationalizing global inclusion processes and initiatives.\n- Helping drive the DIB strategy at the division level, including objectives and key results (OKRs), key performance indicators (KPIs), and strategic initiatives."}
+{"key": "gemini-3.5-flash-lite:grade:004ea26bceca86ac0dd3d7b550697fb93c115ed9583911a068bc7a077fdb686a", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:af40a3fd15205d1c07eba2d239f40f6437b91d43eeb2c55545b1cca5aa941db7", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:67ac316bce7c71c2cbd919f5d37be8013816de1f87fa17f72de5bb0a1011a424", "value": "The recommended training course is the LinkedIn Learning training called How to be a Good Mentor and Mentee."}
+{"key": "gemini-3.5-flash-lite:grade:25caf9b009a50f46e5e497de9b7576914e0e186e3e4eec0650d977e11adead1c", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:509ee655afa85c48031e6fa07bf638d5c4db6d8d765a9ae907237df60cc87d49", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:d8b5180cbd0efa584b02468816001031f2c81dee971a1a27a67f8e97b9bd70d8", "value": "The recommended training course for mentors and mentees is the LinkedIn Learning training called How to be a Good Mentor and Mentee."}
+{"key": "gemini-3.5-flash-lite:grade:dfda7e0e953e2c5eb11e168abdb336254d898f89447f1c05d5ed24a261313888", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d9778f7529384bd41be7d4b9b4982e50a4f9e50ceb1616ff0007881b02339774", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:506cb4d51e79ecde79969da39cf96f10ab67cbad7f9823f8e1bd0c422764e083", "value": "Yes, under Korea's Occupational Safety and Health Act, employees are required to complete a health exam arranged by the company. You must complete your checkup by December 31 of the calendar year."}
+{"key": "gemini-3.5-flash-lite:grade:b5307922f93dfe4e0e4a30402876b91f42ef84352fcbad5ae462d257acaf2851", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:988a91714dea65f245db0d711b051dbf225e58e6315887ac9d320e67b9cc5472", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:961ffd752d3540b15c1c611c7e11964452834a0c6d90556b0250d6107771b5b9", "value": "Yes, under Korea's Occupational Safety and Health Act, employees are required to complete a health exam arranged by the company."}
+{"key": "gemini-3.5-flash-lite:grade:12decaafdbf252d9eab7d5646e3f4a1afda886754e096c33d0403dcb6f30f147", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d6361f1909af188ac684420cbe82309d53afaf37632f3028bb91b385d3e9162d", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:370e10ff1eb175f04dfe499a7e41ae3fef81044fed2b943b49f66c6dca02f938", "value": "If your device fails a posture check, you will be blocked from accessing GitLab until the issue is resolved."}
+{"key": "gemini-3.5-flash-lite:grade:2e97efc16b4193ed7a05e44668b4d2ae8bc96a9dfd6b42c65677207dba0967ed", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:6e018e8c6b5a8beccab4588bfeb50ce9a1ec10004a006ad2a824de568b20f7ed", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:9471351158c7aac98c6afa65a4040dc260e2a529c44987ff9926deabfbbca861", "value": "If your device fails a posture check, you will be blocked from accessing GitLab until the issue is resolved."}
+{"key": "gemini-3.5-flash-lite:hallu:626c267d1a85917254bee4c1e2932b23b91766ef70167d8bfbaf3508db3dac09", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:22119b918d57b409eed02fb32d79bb868ea55c6296dd95c974156fdb44252bc6", "value": "Leadership DIB Council members are expected to dedicate 2-3 hours monthly, including the monthly meeting."}
+{"key": "gemini-3.5-flash-lite:grade:60b6aa7d70239100ea00bc10612c5c3d6803cd4b721835f817066c72a4807adf", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:ef2c69cc060641599b7325bf7efcb34d46f8ce34b6f7504cf8e24889375179fd", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:36fa29108c397fc1f4e06778bd34a5d2d7aa08dec83b30682ecddad8ef9ae7d6", "value": "I don't know based on the available documents."}
+{"key": "gemini-3.5-flash-lite:grade:9ea76a5ec90e5176e675da31ee39247c423cdfa770ff0f1329bf4c3b757be7c4", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:c0c954c601b78a39f71a196cc7c42950b0f03c0c61401b6a7a10424ebd854096", "value": "To become a sponsor, the individual must be a Senior Leader who is a People Manager or Manager of Managers (and not the sponsee's direct manager) and must have been at GitLab for 6+ months. Additionally, they must have available bandwidth to carry out the sponsorship program and be able to commit to the defined duration of the program, including training, kick-off calls, and bi-weekly 1-1s with the sponsee."}
+{"key": "gemini-3.5-flash-lite:grade:6aa905ceb573998413e2334efea4c3f5fbd359eff2a52f1643274ff355739877", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:ba6e2a8ee724ccae737f8bc556e3de139b9450c65615505448a53a0b631b6be7", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:21718419f6d94e4f114d60472e5f437632cdac2a90f324075471b1c8357f99ea", "value": "Based on the provided documents, a sponsor must be a Senior Leader (People Manager or Manager of Managers) who is not the sponsee's direct manager, must have been at GitLab for 6+ months, and must be able to commit to the defined duration of the sponsorship program. Additionally, they must meet the requirements and fit within the outlined criteria."}
+{"key": "gemini-3.5-flash-lite:grade:d816809a21f960b9780ca725a389f362737e82577dde625d214da7fe7b9fecae", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:7bab23b18bf4596b060e6bcfed971d9e24f0012bb79a2fb0b1dc3ce0a8a68c70", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:ab1e09154e3414cb3bf4702cb5f178957c3e411a72bb0cfe785e934853293f08", "value": "Based on the available documents, Fleet is used as the endpoint management solution for Mac laptops."}
+{"key": "gemini-3.5-flash-lite:grade:c97cfc436d4a839089d0d80634c0a71891f9186f952c959e1191b335e4bef664", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d7753d4d8682f4a465d9c43641f5503892ce60873917bd73a8adcbe700ba6ac0", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:b1580e574047ba303f71d2d3a1cda78f23e8f5574c112a171b03bc938e847433", "value": "Fleet is used as the endpoint management solution for macOS laptops, and all macOS laptops procured by GitLab will come configured with it. GitLab Team Members procuring and expensing Mac Laptops are required to have their Mac enrolled in Fleet as part of their Day 1 Security tasks."}
+{"key": "gemini-3.5-flash-lite:grade:75529944d7feff63e232c0a4b06b5196c75a3b2c53d8abba04d6ee56ecf2a639", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:a1e070ec7fa3fb39099db1f003e4ee6f92e135621fd3b7e6bea1ed8421ac6d33", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:1a3d1ef85925bc9b217c839f41696690e5a15d42cb1b39ef6ead561e75fc2992", "value": "Relevant in-scope policies must be acknowledged by team members during onboarding training and annually thereafter."}
+{"key": "gemini-3.5-flash-lite:grade:8f1f986b4d04f9d8b9448940ac5327a3af2237258ddee36388c88b1268e9922c", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:b09c466bd1f655df9995fa056f4f0fa0154e335ad0ac0e04353e453a615c864e", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:7d41dc7484135540567d0db6fb35002cdf9202950d65e976948423113a079562", "value": "Team members are required to acknowledge relevant in-scope policies during onboarding training and annually thereafter."}
+{"key": "gemini-3.5-flash-lite:grade:0e30ff8c2a77ca7033606323f0af666c42342b9e694e9815309a38a07e47ac2e", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:c28fe12dd4dc0022bf239636ba3ab4819bae1c5caa9500aadfe96e06fba870be", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:e8536948082c2f9f224f467e947fb560de2a22b4ac4bc41e131e60da894b7ea4", "value": "A system must trigger a temporary account lockout after 10 failed login attempts. If the system does not support lockout after 10 attempts or less, the lockout must be configured to the minimum value allowed by the system."}
+{"key": "gemini-3.5-flash-lite:grade:81e2d5e627a307692694fef6b717835c79ad5d5d7ab24f717b4dc39417c6bc8d", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:92b770b70f9cb6ac8be4f72103bef9c44874a3aaa66397fae9a554b747bfa950", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:70de2a9909411b2a9ef31cfe1f995fb18a8c4200adf1173a087cc6dc1a2c3d2d", "value": "A system must trigger a temporary account lockout after 10 failed attempts. If the system does not support lockout after 10 attempts or less, it must be configured to the minimum value allowed by the system."}
+{"key": "gemini-3.5-flash-lite:grade:e8be9812454c76687ec0b591483180ec5a18fb49457659e18b8db37a39a5a5d3", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:d69ade1e8b8bc54abb93023240e85f698df08b23248f7300dba82f9c0c9c0856", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:5dfebc14537e945facd29204d98e159be869e2209f888a277f2d87cb2537ee86", "value": "The Chief Financial Officer serves as the Management DRI for the Disclosure Committee."}
+{"key": "gemini-3.5-flash-lite:grade:17ded6517aa7a5fd8acfbe533a0ee1dfc701ff56b2faf886093b1b1043d828f0", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:a3cb37a62f9f33d7b2f4ac9660f2d2f573be343990729352e22ec8691c586b06", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:ad62ba7e73ded380eb46a6cd89869cecbc52347db5c4fa01d75acb499fe7c855", "value": "The Chief Financial Officer serves as the Management DRI for the Disclosure Committee."}
+{"key": "gemini-3.5-flash-lite:hallu:bbdaa3f3e835ad0887b528d8834291f17dd0a6d34fc2a8ec271cdb05f3553187", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:c3280373cf199ec8e2a6d3a28bb39e76c6bb3f440af7494b373c6c9337d26a53", "value": "When conducting a survey, a separate screen or page must be created within the survey where the participant can select to be entered into the sweepstakes and view the abbreviated rules."}
+{"key": "gemini-3.5-flash-lite:grade:2aa7a9e75cabf48ebd8a839e841b0f2804fd0bc89b3e1624fca3cb5c7bc4b701", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:600dc1366aa284e4004cc33fd08dea3750e6387f9e6b122fee6b71066ca37829", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:2fbb3a69c6b2d27ee7c769fcaa6957910d8bff6e67cc04571a0800c65462dbcb", "value": "When conducting a survey, you must create a separate screen or page within the survey where participants can select to be entered into the sweepstakes and view the abbreviated rules."}
+{"key": "gemini-3.5-flash-lite:grade:5de0a6caa996faab884bf33615123b674a2736f452ed618bd3d480fb5d155c4c", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:420e4b9b40271536a25e0ecd3dd5b151f3ecde7abe574ae43820d9a916359fee", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:812474ca1f02c87fb4b19f49d3c7cf9ad7f2244bc8fee74e604e95ca5af768fd", "value": "Team Members can opt-out of most public exposure as long as there is no requirement in their job description to be public-facing. On the team page, you can remove yourself, modify the available content, or use your initials or an alias instead of your name. To limit exposure from recorded meetings, you can keep your camera turned off and use an alias or initials on your Zoom profile."}
+{"key": "gemini-3.5-flash-lite:grade:98321e4f4f9be0eceb7b4bdecf0de9847fd587c701a94c54583c6d17cc13b0bb", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:dc0fcca80bfc99326586e4f62f0776fc630538609156dc8585e717d801fb0156", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:4cb2bfea665e244356b8a637d936c3d1314f4d14bff38f1b3a5b7fae0e743b83", "value": "To opt out of public exposure on team pages, you can remove yourself from the page, modify the available content, or use your initials or an alias instead of your name, provided there is no requirement in your job description to be public-facing. To limit unwanted exposure from team videos, you can keep your camera turned off and add an alias or initials to your Zoom profile."}
+{"key": "gemini-3.5-flash-lite:grade:4c2b7616df3c9b15b183bb11948edb8e48d0a9b9ffc5b83d06555ce8796b3018", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:fc47541054735414cf27060d1b23bdcf4e6c61cbe07bfb5fd7e2274d6eded268", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:73c4c77808c9ecaa6e6717c66a4b14ebbe7825aa621a73e9b8df587e9688b75b", "value": "The Planned Personnel Sheet is housed in Adaptive and reflects Gross Future Starts (i.e., includes roles that will eventually be filled via Internal Hires)."}
+{"key": "gemini-3.5-flash-lite:grade:5dbe4529e79ec98ac39116f19bbc1e4bb77f2b72496509e5de58ea74849f099b", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:28876573fce986e6973bedb2e6fa1e3c6180c81dba3e47780efbfe62e376da4b", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:8340b80aa4459f49424086b6518e5b501088fa1de80752225fa6d425313c1494", "value": "The Planned Personnel Sheet is housed in Adaptive and reflects Gross Future Starts (i.e., includes roles that will eventually be filled via Internal Hires)."}
+{"key": "gemini-3.5-flash-lite:hallu:69f498be4add385c2e6b20b32e76268ab48e2725c0015f73a74bc2751ee3d086", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:d5fc8ae72b75778b78ee5e0c999cdae6ef676285a642264a548c5a6625357920", "value": "Yes, all GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program."}
+{"key": "gemini-3.5-flash-lite:grade:4e1ef86a9a969a1e7381b5bb7b08992c4f19dcf76bf5b502d97c41433e180bf1", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:9f05e8c3a12621c7749b1e4f755d640938fd7118469275845bb2cd2b74b55c53", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:ecbecbb0d715790550ffabb1a7b2906596e9da912c4dcd489b5645fe8439823f", "value": "Initiating and completing a DPIA typically involves a Product Manager, a business/technical owner, and the appropriate risk owner for the team."}
+{"key": "gemini-3.5-flash-lite:grade:4a30be16d0f533cb2f5457a701aa3f9168f7f2189910b6a06b801fe85470c794", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:6dd2affbc00a4b3017e59f80507406ae5ea875f8cf097c3d705bfe4e7d611486", "value": 0.0}
+{"key": "gemini-3.5-flash-lite:answer:142d8caa87aee243deabe43e984d6fe09eeb4a9d8ffe389364d2dbf23250a794", "value": "When initiating and completing a DPIA, it typically involves a Product Manager, a business/technical owner, and the appropriate risk owner for the team."}
+{"key": "gemini-3.5-flash-lite:grade:99d50ae9c88ec6bab5654ef04401900c1943e374f496ed2f844ef673ae804a1f", "value": 1.0}
+{"key": "gemini-3.5-flash-lite:hallu:586d185b412e363172d4382498d82fe800a8cb8c5514ec86a53f1e44dbb8409c", "value": 0.0}

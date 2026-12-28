@@ -1,0 +1,1118 @@
+{
+ "summary": {
+  "context_hit": {
+   "base": 0.95,
+   "finetuned": 0.9666666666666667,
+   "diff": 0.016666666666666666,
+   "diff_lo": 0.0,
+   "diff_hi": 0.053595779220778864
+  },
+  "answer_correctness": {
+   "base": 0.9416666666666667,
+   "finetuned": 0.9333333333333333,
+   "diff": -0.008333333333333333,
+   "diff_lo": -0.05660377358490566,
+   "diff_hi": 0.040983606557377046
+  },
+  "hallucination_rate": {
+   "base": 0.016666666666666666,
+   "finetuned": 0.0,
+   "diff": -0.016666666666666666,
+   "diff_lo": -0.05357142857142857,
+   "diff_hi": 0.0
+  },
+  "refusal_rate": {
+   "base": 0.05,
+   "finetuned": 0.05,
+   "diff": 0.0,
+   "diff_lo": -0.04918032786885246,
+   "diff_hi": 0.04838709677419355
+  }
+ },
+ "rows": {
+  "base": [
+   {
+    "query_id": "people-group/time-off-and-absence/leave-types#004::q",
+    "doc_id": "people-group/time-off-and-absence/leave-types",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If you have questions before your leave begins, please contact leaves@gitlab.com."
+   },
+   {
+    "query_id": "security/corporate/systems/linux/security#001::q",
+    "doc_id": "security/corporate/systems/linux/security",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Security patches must be applied within 7 days of release."
+   },
+   {
+    "query_id": "business-technology/readmes/rey-manlangit#001::q",
+    "doc_id": "business-technology/readmes/rey-manlangit",
+    "context_hit": 1.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#008::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You must provide as much information as possible regarding the prize(s), such as the number of prizes, size(s) available, color(s), technical specifications, and brand name. The rules must clearly describe the prizes to avoid interpretation or confusion. Additionally, you must know what prizes and how many prizes will be awarded prior to creating rules."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#003::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Full-time Netherlands team members receive a EUR 150 gross monthly allowance to help cover healthcare costs."
+   },
+   {
+    "query_id": "security/policies_and_standards/password-standard#013::q",
+    "doc_id": "security/policies_and_standards/password-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the available documents, all third-party applications that house GitLab confidential data are required to authenticate via Okta, effective FY23 Q3."
+   },
+   {
+    "query_id": "security/corporate/systems/1password/setup#006::q",
+    "doc_id": "security/corporate/systems/1password/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If your admin account is not listed, click **Sign in to another account**, choose the `gitlab.1password.com` tile on the 1Password website, verify that your `{handle}-admin@gitlab.com` email address is shown, and type in your master password."
+   },
+   {
+    "query_id": "legal/process-for-a-conference-sweepstakes#028::q",
+    "doc_id": "legal/process-for-a-conference-sweepstakes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Executed winner declarations must be retained for 24 months after the winner is confirmed."
+   },
+   {
+    "query_id": "security/corporate/systems/vpn/troubleshooting#002::q",
+    "doc_id": "security/corporate/systems/vpn/troubleshooting",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To force-close and restart the NordLayer service on Linux, enter the following commands:\n\n```shell\nsudo systemctl kill -s SIGKILL nordlayer.service\nsudo systemctl start nordlayer.service\n```"
+   },
+   {
+    "query_id": "people-group/people-ops-tech-analytics/people-analytics#007::q",
+    "doc_id": "people-group/people-ops-tech-analytics/people-analytics",
+    "context_hit": 1.0,
+    "answer_correctness": 0.5,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "According to the core governance principles, the data warehouse is built on technologies like dbt and Snowflake."
+   },
+   {
+    "query_id": "legal/anti-retaliation-policy#003::q",
+    "doc_id": "legal/anti-retaliation-policy",
+    "context_hit": 0.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Anti-Retaliation Policy applies to all officers, employees, and direct and indirect contractors of GitLab and of its direct and indirect subsidiaries (each a \"Team Member\")."
+   },
+   {
+    "query_id": "security/security-and-technology-policies/security-and-technology-policies-management#003::q",
+    "doc_id": "security/security-and-technology-policies/security-and-technology-policies-management",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Security Governance Team is responsible for conducting the annual controlled documents review."
+   },
+   {
+    "query_id": "finance/growth-and-development/finbt-mentorship#000::q",
+    "doc_id": "finance/growth-and-development/finbt-mentorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The FinBT Department launched its limited mentorship program pilot starting in Q1FY24."
+   },
+   {
+    "query_id": "legal/privacy/dpia#002::q",
+    "doc_id": "legal/privacy/dpia",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A Data Protection Impact Assessment (DPIA) is strictly required when the level of risk to the rights and freedoms of natural persons is deemed \"high\", or for data processing that is likely to be high risk."
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#007::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, neurodivergence is considered a disability, which refers to any physical or mental condition that limits a major life activity, or a history of such a condition. This includes cognitive disabilities like ADHD, Dyslexia, and Autism, as well as mental health concerns and physical conditions."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#007::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Questions intended for use in a survey or quiz as part of a promotional game must be submitted for review so that Legal can understand more about the promotional game, what rules may apply, and what language to include in the rules."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#040::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The email address to register for VHI midwife support is midwife@vhi.ie."
+   },
+   {
+    "query_id": "finance/jihu-support/jihu-database-change-process#016::q",
+    "doc_id": "finance/jihu-support/jihu-database-change-process",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Review efficiency can be increased by configuring the `DANGER_GITLAB_API_TOKEN` in the forked project, which allows Danger to run and suggest relevant reviewers among other helpful content."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#023::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You must open a Policy Exception Request to use a non-company device. While this is a temporary solution, the non-company system must meet basic configuration standards, but a Microsoft Windows system is not allowed access under any circumstances. You should also see the lost or stolen procedures for additional information."
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#002::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Disability & Neurodivergence TMRG advocates for physical conditions related to sight, sound, and/or mobility, as well as mental health concerns and cognitive disabilities like ADHD, anxiety, depression, Dyslexia, Autism, and other cognitive disabilities."
+   },
+   {
+    "query_id": "company/culture/all-remote/workspace#030::q",
+    "doc_id": "company/culture/all-remote/workspace",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should use an external keyboard because laptop keyboards are engineered to fit the laptop rather than to be ergonomic. An external keyboard allows you to adjust it so that you type in a natural way, which reduces strain on your wrists and fingers."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#026::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Employees should review and refresh their Individual Growth Plan (IGP) in February and during the August mid-year IGP review and refresh. Additionally, Workday will remind employees to review and refresh their IGP every 6 months after their manager provides input."
+   },
+   {
+    "query_id": "security/corporate/systems/sentinelone/setup#001::q",
+    "doc_id": "security/corporate/systems/sentinelone/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To add an exclusion for SentinelOne, edit `/etc/aide.conf` and add `!/opt/sentinelone/mount` to the end to ignore the SentinelOne Agent mount directory. You can do this by running the command: \n\n```shell\necho '!/opt/sentinelone/mount' | sudo tee -a /etc/aide.conf\n```"
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#006::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You can find random one-to-one coffee chats by joining the `#neurodiverse-coffee-chat` Slack channel to randomly connect in a \"donut\" coffee chat."
+   },
+   {
+    "query_id": "people-group/offboarding/offboarding_standards#020::q",
+    "doc_id": "people-group/offboarding/offboarding_standards",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "All departmental offboarding tasks must be completed within 5 days of the offboarding date."
+   },
+   {
+    "query_id": "security/corporate/systems/linux/setup#002::q",
+    "doc_id": "security/corporate/systems/linux/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, for laptops shipped with OEM Windows, you may want to make a full drive backup (e.g., using open source utility Clonezilla) to an external drive before installing Linux."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#008::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members providing technical support are permitted to migrate RED classified customer data solely to their GitLab-managed laptops for active customer support cases, subject to specific logging and prompt deletion requirements."
+   },
+   {
+    "query_id": "legal/anti-corruption-policy#048::q",
+    "doc_id": "legal/anti-corruption-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Any questions on how to record transactions should be referred to the Chief Legal Officer."
+   },
+   {
+    "query_id": "total-rewards/benefits/parental-leave-toolkit#011::q",
+    "doc_id": "total-rewards/benefits/parental-leave-toolkit",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You can send feedback about your parental leave experience by emailing `leaves@domain` or by opening an issue using the Parental Feedback Issue Template."
+   },
+   {
+    "query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#003::q",
+    "doc_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "From the Apple menu, go to **System Settings** \u2192 **Lock Screen**, and set **Require password after screen saver begins or display is turned off** to an appropriate interval (immediately is recommended)."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#024::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the provided documents, you are entitled to 5 days of paid Birth Leave (100% salary) to be used within 4 weeks of birth."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#013::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The official English language rules are permanently hosted \"here\" (with translated versions hosted for French and German), and they govern every sweepstakes. You will need to create a new page under the GitLab Sweepstakes page for your Official Rules, add a link to the list of Current promotional games, and link to them from the landing page of your entry form or promotion. Abbreviated Rules must be present wherever there is a mention of the promotion or prizes."
+   },
+   {
+    "query_id": "company/culture/all-remote/the-gitlab-test-remote-work#001::q",
+    "doc_id": "company/culture/all-remote/the-gitlab-test-remote-work",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A score of 10 or lower indicates that there are significant office-first strongholds preventing the organization from reaching Phase 4 of Remote Adaption."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#010::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should email your appointment details to total-rewards@gitlab.com."
+   },
+   {
+    "query_id": "business-technology/enterprise-applications/pmo#024::q",
+    "doc_id": "business-technology/enterprise-applications/pmo",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The IT EntApps Leadership meeting is held weekly on Mondays."
+   },
+   {
+    "query_id": "company/culture/inclusion/leadership-dib-council#007::q",
+    "doc_id": "company/culture/inclusion/leadership-dib-council",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 1.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the provided documents, a team member must meet a minimum of 6 months tenure."
+   },
+   {
+    "query_id": "security/corporate/systems/1password/setup#005::q",
+    "doc_id": "security/corporate/systems/1password/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To sign out of your normal user account (`{handle}@gitlab.com`), click the three dots next to it and choose **Sign Out**. Repeat these actions for any other accounts that appear, such as your personal 1Password email address."
+   },
+   {
+    "query_id": "business-technology/enterprise-applications/entapps-crm#009::q",
+    "doc_id": "business-technology/enterprise-applications/entapps-crm",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "For Salesforce or Zuora requests, you should choose the \"**CM: Configuration Change (Generic)**\" template when submitting."
+   },
+   {
+    "query_id": "security/policies_and_standards/security-logging-standard#013::q",
+    "doc_id": "security/policies_and_standards/security-logging-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, the source IP address and destination IP address are required fields for Authentication Events."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#007::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If you are stuck on the questions, you can keep a simple energy journal for one week. Note when you feel energized or drained throughout your workday, then look for patterns to guide your reflection."
+   },
+   {
+    "query_id": "legal/ethics-compliance-program/ai-ethics-principles#003::q",
+    "doc_id": "legal/ethics-compliance-program/ai-ethics-principles",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To avoid biased outcomes, GitLab should incorporate DIB into the development process whenever and wherever possible, question whether the AI system is prone to unfair bias or has exhibited bias/skewed data, test for bias before deploying AI features, and refuse to deploy AI features if bias is apparent."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#015::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should focus on 1-3 meaningful development goals per review period."
+   },
+   {
+    "query_id": "company/culture/all-remote/workspace#058::q",
+    "doc_id": "company/culture/all-remote/workspace",
+    "context_hit": 0.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "legal/ai-functionality-terms-v2#011::q",
+    "doc_id": "legal/ai-functionality-terms-v2",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Upon expiration or termination of the terms, the Customer shall immediately discontinue all use of the AI Functionality."
+   },
+   {
+    "query_id": "legal/conference-sweepstakes-rules-french#014::q",
+    "doc_id": "legal/conference-sweepstakes-rules-french",
+    "context_hit": 0.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "legal/esg/fy23-esg-report#026::q",
+    "doc_id": "legal/esg/fy23-esg-report",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "In FY24, the Leadership DIB Council is focused on assisting in the creation of DIB behaviors for all job levels, actively promoting and developing key results for neurodiversity inclusion, assisting in operationalizing global inclusion processes and initiatives, and helping drive the DIB strategy at the division level including OKRs, KPIs, and strategic initiatives."
+   },
+   {
+    "query_id": "finance/growth-and-development/finbt-mentorship#022::q",
+    "doc_id": "finance/growth-and-development/finbt-mentorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The recommended training course is the LinkedIn Learning training called How to be a Good Mentor and Mentee."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#007::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, under Korea's Occupational Safety and Health Act, employees are required to complete a health exam arranged by the company. You must complete your checkup by December 31 of the calendar year."
+   },
+   {
+    "query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#000::q",
+    "doc_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If your device fails a posture check, you will be blocked from accessing GitLab until the issue is resolved."
+   },
+   {
+    "query_id": "company/culture/inclusion/leadership-dib-council#014::q",
+    "doc_id": "company/culture/inclusion/leadership-dib-council",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Leadership DIB Council members are expected to dedicate 2-3 hours monthly, including the monthly meeting."
+   },
+   {
+    "query_id": "company/culture/inclusion/dib-sponsorship#012::q",
+    "doc_id": "company/culture/inclusion/dib-sponsorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To become a sponsor, the individual must be a Senior Leader who is a People Manager or Manager of Managers (and not the sponsee's direct manager) and must have been at GitLab for 6+ months. Additionally, they must have available bandwidth to carry out the sponsorship program and be able to commit to the defined duration of the program, including training, kick-off calls, and bi-weekly 1-1s with the sponsee."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#004::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the available documents, Fleet is used as the endpoint management solution for Mac laptops."
+   },
+   {
+    "query_id": "security/security-and-technology-policies/security-and-technology-policies-management#006::q",
+    "doc_id": "security/security-and-technology-policies/security-and-technology-policies-management",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Relevant in-scope policies must be acknowledged by team members during onboarding training and annually thereafter."
+   },
+   {
+    "query_id": "security/policies_and_standards/password-standard#008::q",
+    "doc_id": "security/policies_and_standards/password-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A system must trigger a temporary account lockout after 10 failed login attempts. If the system does not support lockout after 10 attempts or less, the lockout must be configured to the minimum value allowed by the system."
+   },
+   {
+    "query_id": "finance/committee-composition#000::q",
+    "doc_id": "finance/committee-composition",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Chief Financial Officer serves as the Management DRI for the Disclosure Committee."
+   },
+   {
+    "query_id": "legal/process-for-a-conference-sweepstakes#005::q",
+    "doc_id": "legal/process-for-a-conference-sweepstakes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "When conducting a survey, a separate screen or page must be created within the survey where the participant can select to be entered into the sweepstakes and view the abbreviated rules."
+   },
+   {
+    "query_id": "legal/privacy/employee-privacy-policy#063::q",
+    "doc_id": "legal/privacy/employee-privacy-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Team Members can opt-out of most public exposure as long as there is no requirement in their job description to be public-facing. On the team page, you can remove yourself, modify the available content, or use your initials or an alias instead of your name. To limit exposure from recorded meetings, you can keep your camera turned off and use an alias or initials on your Zoom profile."
+   },
+   {
+    "query_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes#026::q",
+    "doc_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Planned Personnel Sheet is housed in Adaptive and reflects Gross Future Starts (i.e., includes roles that will eventually be filled via Internal Hires)."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#016::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, all GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program."
+   },
+   {
+    "query_id": "legal/privacy/dpia#014::q",
+    "doc_id": "legal/privacy/dpia",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Initiating and completing a DPIA typically involves a Product Manager, a business/technical owner, and the appropriate risk owner for the team."
+   }
+  ],
+  "finetuned": [
+   {
+    "query_id": "people-group/time-off-and-absence/leave-types#004::q",
+    "doc_id": "people-group/time-off-and-absence/leave-types",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If you have questions before your leave begins, please contact leaves@gitlab.com."
+   },
+   {
+    "query_id": "security/corporate/systems/linux/security#001::q",
+    "doc_id": "security/corporate/systems/linux/security",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Security patches must be applied within 7 days of release."
+   },
+   {
+    "query_id": "business-technology/readmes/rey-manlangit#001::q",
+    "doc_id": "business-technology/readmes/rey-manlangit",
+    "context_hit": 1.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#008::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You must provide as much information as possible regarding the prizes, such as the number of prizes, size(s) available, color(s), and technical specifications. Additionally, it is necessary to know what prizes and how many prizes will be awarded prior to creating rules."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#003::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Full-time Netherlands team members receive a EUR 150 gross monthly medical allowance."
+   },
+   {
+    "query_id": "security/policies_and_standards/password-standard#013::q",
+    "doc_id": "security/policies_and_standards/password-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Effective FY23 Q3, all third-party applications that house GitLab confidential data are required to authenticate via Okta. Security Notices will be required in all cases where Okta is not supported."
+   },
+   {
+    "query_id": "security/corporate/systems/1password/setup#006::q",
+    "doc_id": "security/corporate/systems/1password/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If your admin account is not listed, click **Sign in to another account**. After redirecting to the 1Password website, choose the `gitlab.1password.com` tile, verify that your `{handle}-admin@gitlab.com` email address is shown, and then type in your master password."
+   },
+   {
+    "query_id": "legal/process-for-a-conference-sweepstakes#028::q",
+    "doc_id": "legal/process-for-a-conference-sweepstakes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Executed winner declarations must be retained for 24 months after the winner is confirmed."
+   },
+   {
+    "query_id": "security/corporate/systems/vpn/troubleshooting#002::q",
+    "doc_id": "security/corporate/systems/vpn/troubleshooting",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To force-close and restart the application on Linux, enter the following commands:\n```shell\nsudo systemctl kill -s SIGKILL nordlayer.service\nsudo systemctl start nordlayer.service\n```"
+   },
+   {
+    "query_id": "people-group/people-ops-tech-analytics/people-analytics#007::q",
+    "doc_id": "people-group/people-ops-tech-analytics/people-analytics",
+    "context_hit": 1.0,
+    "answer_correctness": 0.5,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "According to the core governance principles, the data warehouse is built on technologies like dbt and Snowflake."
+   },
+   {
+    "query_id": "legal/anti-retaliation-policy#003::q",
+    "doc_id": "legal/anti-retaliation-policy",
+    "context_hit": 0.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the available documents, the Anti-Retaliation Policy applies to all officers, employees, and direct and indirect contractors of GitLab and of its direct and indirect subsidiaries (each a \"Team Member\")."
+   },
+   {
+    "query_id": "security/security-and-technology-policies/security-and-technology-policies-management#003::q",
+    "doc_id": "security/security-and-technology-policies/security-and-technology-policies-management",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Security Governance Team is responsible for conducting the annual controlled documents review."
+   },
+   {
+    "query_id": "finance/growth-and-development/finbt-mentorship#000::q",
+    "doc_id": "finance/growth-and-development/finbt-mentorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The FinBT Department will start its limited mentorship program pilot in Q1FY24."
+   },
+   {
+    "query_id": "legal/privacy/dpia#002::q",
+    "doc_id": "legal/privacy/dpia",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A Data Protection Impact Assessment (DPIA) is strictly required when the level of risk to the rights and freedoms of natural persons is deemed \"high,\" or for data processing that is likely to be high risk."
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#007::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, neurodivergence is considered a disability, which is defined as any physical or mental condition that limits a major life activity, or a history of such a condition. This includes conditions such as ADHD, Dyslexia, and Autism."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#007::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "When including a survey in a promotional game, the questions intended for use in the survey or quiz must be submitted for review so Legal can understand more about the promotional game, what rules may apply, and what language to include in the rules."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd#040::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To register for VHI midwife support, you can email midwife@vhi.ie or register via the VHI App."
+   },
+   {
+    "query_id": "finance/jihu-support/jihu-database-change-process#016::q",
+    "doc_id": "finance/jihu-support/jihu-database-change-process",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To increase review efficiency when creating a merge request from a fork, we suggest configuring the `DANGER_GITLAB_API_TOKEN` in the forked project. This allows running Danger, which suggests relevant reviewers along with other helpful content for the review."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#023::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If your corporate laptop is unavailable or unusable due to loss, theft, or disrepair, you must open a Policy Exception Request using the exception processes for using non-company devices. While this is a temporary solution, the non-company system must still meet basic configuration standards, and a Microsoft Windows system is strictly not allowed under any circumstances."
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#002::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Disability & Neurodivergence TMRG advocates for physical conditions related to sight, sound, and/or mobility, as well as mental health concerns like ADHD, anxiety, depression, dyslexia, autism, and other cognitive disabilities."
+   },
+   {
+    "query_id": "company/culture/all-remote/workspace#030::q",
+    "doc_id": "company/culture/all-remote/workspace",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should use an external keyboard because laptop keyboards are engineered to fit the laptop rather than to be ergonomic. An external keyboard allows you to adjust it so that you type in a natural way, which reduces strain on your wrists and fingers."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#026::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Employees should review and refresh their Individual Growth Plan (IGP) in February (to review and refresh), August (for a mid-year review and refresh), and Workday will remind them to review and refresh it every 6 months after their manager provides input."
+   },
+   {
+    "query_id": "security/corporate/systems/sentinelone/setup#001::q",
+    "doc_id": "security/corporate/systems/sentinelone/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To add an exclusion for SentinelOne in AIDE, edit `/etc/aide.conf` and add `!/opt/sentinelone/mount` to the end to ignore the SentinelOne Agent mount directory. You can do this by running the command: `echo '!/opt/sentinelone/mount' | sudo tee -a /etc/aide.conf`."
+   },
+   {
+    "query_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability#006::q",
+    "doc_id": "company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You can find random one-to-one coffee chats for neurodiverse team members by joining the `#neurodiverse-coffee-chat` Slack channel in a \"donut\" coffee chat."
+   },
+   {
+    "query_id": "people-group/offboarding/offboarding_standards#020::q",
+    "doc_id": "people-group/offboarding/offboarding_standards",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "All offboarding tasks by all departments need to be completed within 5 days of the offboarding date."
+   },
+   {
+    "query_id": "security/corporate/systems/linux/setup#002::q",
+    "doc_id": "security/corporate/systems/linux/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, for laptops shipped with OEM Windows, you may want to make a full drive backup (e.g., using open source utility Clonezilla) to an external drive before installing Linux."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#008::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members providing technical support are permitted to migrate RED classified customer data solely to their GitLab-managed laptops for active customer support cases, provided the data is promptly deleted upon resolution of the case, all activities are logged in the ZenDesk ticket, and it is permanently removed (including emptying the Trash on macOS or using the `rm` command-line utility)."
+   },
+   {
+    "query_id": "legal/anti-corruption-policy#048::q",
+    "doc_id": "legal/anti-corruption-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Any questions on how to record transactions should be referred to the Chief Legal Officer."
+   },
+   {
+    "query_id": "total-rewards/benefits/parental-leave-toolkit#011::q",
+    "doc_id": "total-rewards/benefits/parental-leave-toolkit",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You can send feedback about your parental leave experience by emailing `leaves@domain` or by opening an issue using the Parental Feedback Issue Template."
+   },
+   {
+    "query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#003::q",
+    "doc_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "From the Apple menu, go to **System Settings** \u2192 **Lock Screen**. Then, set **Require password after screen saver begins or display is turned off** to an appropriate interval (immediately is recommended)."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands#024::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the provided documents, you are entitled to 5 days of paid Birth Leave (at 100% salary), which must be used within 4 weeks of birth. Additionally, you are entitled to 5 weeks of paid Additional Birth Leave to be used within 6 months (at 70% of the maximum day wage)."
+   },
+   {
+    "query_id": "legal/marketing-collaboration#013::q",
+    "doc_id": "legal/marketing-collaboration",
+    "context_hit": 1.0,
+    "answer_correctness": 0.5,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the provided context, Official Rules should be hosted by creating a new page under the GitLab Sweepstakes page and adding a link to the list of Current promotional games. Additionally, the official English language rules are permanently hosted online, and translated versions are permanently hosted at specific links for French and German."
+   },
+   {
+    "query_id": "company/culture/all-remote/the-gitlab-test-remote-work#001::q",
+    "doc_id": "company/culture/all-remote/the-gitlab-test-remote-work",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A score of 10 or lower on the test indicates that there are significant office-first strongholds preventing the organization from reaching Phase 4 of Remote Adaption (Intentionality)."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#010::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should email your appointment details to total-rewards@gitlab.com."
+   },
+   {
+    "query_id": "business-technology/enterprise-applications/pmo#024::q",
+    "doc_id": "business-technology/enterprise-applications/pmo",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The IT EntApps Leadership meeting is held weekly on Mondays."
+   },
+   {
+    "query_id": "company/culture/inclusion/leadership-dib-council#007::q",
+    "doc_id": "company/culture/inclusion/leadership-dib-council",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To be selected for the Leadership DIB Council, a team member must meet a minimum tenure of 6 months."
+   },
+   {
+    "query_id": "security/corporate/systems/1password/setup#005::q",
+    "doc_id": "security/corporate/systems/1password/setup",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To sign out of your normal user account, click the three dots next to your listed normal user account (`{handle}@gitlab.com` and not `{handle}-admin@gitlab.com`) and choose **Sign Out**."
+   },
+   {
+    "query_id": "business-technology/enterprise-applications/entapps-crm#009::q",
+    "doc_id": "business-technology/enterprise-applications/entapps-crm",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "You should use the \"CM: Configuration Change (Generic)\" template when submitting a Salesforce or Zuora request."
+   },
+   {
+    "query_id": "security/policies_and_standards/security-logging-standard#013::q",
+    "doc_id": "security/policies_and_standards/security-logging-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes. For Authentication Events, both the Source IP address and Destination IP address are required fields (indicated by \"Yes\")."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#007::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If you feel stuck, you can keep a simple energy journal for one week by noting when you feel energized or drained throughout your workday, and then look for patterns to guide your reflection."
+   },
+   {
+    "query_id": "legal/ethics-compliance-program/ai-ethics-principles#003::q",
+    "doc_id": "legal/ethics-compliance-program/ai-ethics-principles",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To avoid biased outcomes, GitLab should continue to prioritize DIB when building AI-powered features by incorporating DIB into the development process whenever and wherever possible, questioning whether the AI system is prone to unfair bias or has exhibited biased/skewed data, testing for bias before deployment, and refusing to deploy AI features if bias is apparent."
+   },
+   {
+    "query_id": "people-group/learning-and-development/career-development/igp-guide#015::q",
+    "doc_id": "people-group/learning-and-development/career-development/igp-guide",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Focus on 1-3 meaningful development goals per review period."
+   },
+   {
+    "query_id": "company/culture/all-remote/workspace#058::q",
+    "doc_id": "company/culture/all-remote/workspace",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, team members are allowed to spend company money as they would their own for equipment needed to be productive, with guidance provided for various types of equipment. However, any specialized equipment or technology beyond standard offerings requires pre-approval before purchase, or it may not be reimbursed."
+   },
+   {
+    "query_id": "legal/ai-functionality-terms-v2#011::q",
+    "doc_id": "legal/ai-functionality-terms-v2",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Upon expiration or termination of the terms, the Customer shall immediately discontinue all use of the AI Functionality."
+   },
+   {
+    "query_id": "legal/conference-sweepstakes-rules-french#014::q",
+    "doc_id": "legal/conference-sweepstakes-rules-french",
+    "context_hit": 0.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "legal/esg/fy23-esg-report#026::q",
+    "doc_id": "legal/esg/fy23-esg-report",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "In FY24, the Leadership DIB Council is focused on:\n- Assisting in the creation of DIB behaviors to ensure alignment across all job levels of what it means to live the DIB value at GitLab.\n- Actively promoting and developing key results for their departments for neurodiversity inclusion.\n- Assisting in operationalizing global inclusion processes and initiatives.\n- Helping drive the DIB strategy at the division level, including objectives and key results (OKRs), key performance indicators (KPIs), and strategic initiatives."
+   },
+   {
+    "query_id": "finance/growth-and-development/finbt-mentorship#022::q",
+    "doc_id": "finance/growth-and-development/finbt-mentorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The recommended training course for mentors and mentees is the LinkedIn Learning training called How to be a Good Mentor and Mentee."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#007::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, under Korea's Occupational Safety and Health Act, employees are required to complete a health exam arranged by the company."
+   },
+   {
+    "query_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos#000::q",
+    "doc_id": "security/corporate/systems/okta/policy/device-posture-checks/device-posture-macos",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "If your device fails a posture check, you will be blocked from accessing GitLab until the issue is resolved."
+   },
+   {
+    "query_id": "company/culture/inclusion/leadership-dib-council#014::q",
+    "doc_id": "company/culture/inclusion/leadership-dib-council",
+    "context_hit": 1.0,
+    "answer_correctness": 0.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 1.0,
+    "answer": "I don't know based on the available documents."
+   },
+   {
+    "query_id": "company/culture/inclusion/dib-sponsorship#012::q",
+    "doc_id": "company/culture/inclusion/dib-sponsorship",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Based on the provided documents, a sponsor must be a Senior Leader (People Manager or Manager of Managers) who is not the sponsee's direct manager, must have been at GitLab for 6+ months, and must be able to commit to the defined duration of the sponsorship program. Additionally, they must meet the requirements and fit within the outlined criteria."
+   },
+   {
+    "query_id": "people-group/acceptable-use-policy#004::q",
+    "doc_id": "people-group/acceptable-use-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Fleet is used as the endpoint management solution for macOS laptops, and all macOS laptops procured by GitLab will come configured with it. GitLab Team Members procuring and expensing Mac Laptops are required to have their Mac enrolled in Fleet as part of their Day 1 Security tasks."
+   },
+   {
+    "query_id": "security/security-and-technology-policies/security-and-technology-policies-management#006::q",
+    "doc_id": "security/security-and-technology-policies/security-and-technology-policies-management",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Team members are required to acknowledge relevant in-scope policies during onboarding training and annually thereafter."
+   },
+   {
+    "query_id": "security/policies_and_standards/password-standard#008::q",
+    "doc_id": "security/policies_and_standards/password-standard",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "A system must trigger a temporary account lockout after 10 failed attempts. If the system does not support lockout after 10 attempts or less, it must be configured to the minimum value allowed by the system."
+   },
+   {
+    "query_id": "finance/committee-composition#000::q",
+    "doc_id": "finance/committee-composition",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Chief Financial Officer serves as the Management DRI for the Disclosure Committee."
+   },
+   {
+    "query_id": "legal/process-for-a-conference-sweepstakes#005::q",
+    "doc_id": "legal/process-for-a-conference-sweepstakes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "When conducting a survey, you must create a separate screen or page within the survey where participants can select to be entered into the sweepstakes and view the abbreviated rules."
+   },
+   {
+    "query_id": "legal/privacy/employee-privacy-policy#063::q",
+    "doc_id": "legal/privacy/employee-privacy-policy",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "To opt out of public exposure on team pages, you can remove yourself from the page, modify the available content, or use your initials or an alias instead of your name, provided there is no requirement in your job description to be public-facing. To limit unwanted exposure from team videos, you can keep your camera turned off and add an alias or initials to your Zoom profile."
+   },
+   {
+    "query_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes#026::q",
+    "doc_id": "finance/financial-planning-and-analysis/headcount-metrics-and-processes",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "The Planned Personnel Sheet is housed in Adaptive and reflects Gross Future Starts (i.e., includes roles that will eventually be filled via Internal Hires)."
+   },
+   {
+    "query_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits#016::q",
+    "doc_id": "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "Yes, all GitLab Korea team members are automatically enrolled in Korea's National Pension Scheme as part of the Social Security Program."
+   },
+   {
+    "query_id": "legal/privacy/dpia#014::q",
+    "doc_id": "legal/privacy/dpia",
+    "context_hit": 1.0,
+    "answer_correctness": 1.0,
+    "hallucination_rate": 0.0,
+    "refusal_rate": 0.0,
+    "answer": "When initiating and completing a DPIA, it typically involves a Product Manager, a business/technical owner, and the appropriate risk owner for the team."
+   }
+  ]
+ }
+}
